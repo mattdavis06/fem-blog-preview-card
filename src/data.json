@@ -1,0 +1,11 @@
+{
+	"title": "HTML & CSS foundations",
+	"img": "/images/illustration-article.svg",
+	"pubDate": "Published 21 Dec 2023",
+	"tag": "Learning",
+	"text": "These languages are the backbone of every website, defining structure,content, and presentation.",
+	"author": {
+		"name": "Greg Hooper",
+		"avatar": "/images/image-avatar.webp"
+	}
+}
