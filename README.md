@@ -15,7 +15,7 @@ Your users should be able to:
 ### Links
 
 - Solution URL: [FEM-Blog Preview Card](https://github.com/mattdavis06/fem-blog-preview-card)
-- Live Site URL: [blog-preview-card](https://fem-/)
+- Live Site URL: [blog-preview-card](https://fem-blog-preview-card-solution.netlify.app/)
 
 ### Built with
 
